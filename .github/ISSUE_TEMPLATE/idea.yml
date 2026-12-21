@@ -1,0 +1,14 @@
+name: Idea o mejora
+description: Algo que haría quehizo más útil para quien recién empieza
+labels: [mejora]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué te costó o qué te faltó
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Qué propones
