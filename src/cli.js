@@ -5,7 +5,7 @@ import { c, confirmar, escribir } from './terminal.js';
 import { haceCuanto } from './tiempo.js';
 import { volverA } from './volver.js';
 
-export const VERSION = '0.0.0';
+export const VERSION = '0.1.0';
 
 const AYUDA = `quehizo: mira qué cambió el agente y vuelve atrás sin saber git.
 
