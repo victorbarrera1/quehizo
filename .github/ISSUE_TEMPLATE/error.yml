@@ -1,0 +1,27 @@
+name: Algo no funciona
+description: quehizo hizo algo raro o se cayó
+labels: [error]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasó
+      description: Qué escribiste y qué mostró. Pega el texto completo si puedes.
+    validations:
+      required: true
+  - type: textarea
+    id: esperabas
+    attributes:
+      label: Qué esperabas
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de quehizo y de Node
+      placeholder: "quehizo --version y node --version"
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema
+      options: [Windows, macOS, Linux, Otro]
