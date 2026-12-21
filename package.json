@@ -1,0 +1,35 @@
+{
+  "name": "quehizo",
+  "version": "0.0.0",
+  "description": "Mira en español simple qué cambió el agente de código y vuelve atrás sin saber git.",
+  "type": "module",
+  "bin": {
+    "quehizo": "bin/quehizo.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "python3 scripts/demo_gif.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "git",
+    "deshacer",
+    "claude-code",
+    "codex",
+    "opencode",
+    "principiantes",
+    "espanol"
+  ],
+  "author": "Victor Barrera",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorbarrera1/quehizo.git"
+  }
+}
