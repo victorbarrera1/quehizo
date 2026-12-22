@@ -4,6 +4,10 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+### Corregido
+
+- Al cortar la salida (por ejemplo con `| head`) ya no aparece un error EPIPE.
+
 ## [0.1.0] - 2026-12-21
 
 ### Agregado

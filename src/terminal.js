@@ -4,6 +4,13 @@
 import { createInterface } from 'node:readline';
 import { readFileSync } from 'node:fs';
 
+// Si quien lee la salida se cierra antes (por ejemplo al usar "| head -3"),
+// terminamos en silencio en vez de mostrar un error largo.
+process.stdout.on('error', (error) => {
+  if (error.code === 'EPIPE') process.exit(0);
+  throw error;
+});
+
 const usaColor = () =>
   process.stdout.isTTY && !process.env.NO_COLOR && process.env.TERM !== 'dumb';
 
