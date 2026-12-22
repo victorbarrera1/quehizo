@@ -1,6 +1,6 @@
 {
   "name": "quehizo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mira en español simple qué cambió el agente de código y vuelve atrás sin saber git.",
   "type": "module",
   "bin": {
